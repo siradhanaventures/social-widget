@@ -24,5 +24,7 @@ Live preview here: https://htmlpreview.github.io/?https://github.com/siradhanave
 # WordPress Plugin
 Download here: https://github.com/siradhanaventures/social-widget/raw/refs/heads/main/siradhana-social-widget.zip
 
+After install, Settings can be found here: Admin dashboard > Settings > Social Widget
+
 # CDN for .JS
 CDN Url here: https://cdn.jsdelivr.net/gh/siradhanaventures/social-widget@main/social-widget.js
