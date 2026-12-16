@@ -20,3 +20,6 @@ Lightweight Social Widget for any Website (HTML/WordPress/ETC)
 
 # view-preview
 Live preview here: https://htmlpreview.github.io/?https://github.com/siradhanaventures/social-widget/blob/main/index.html
+
+# wordpress-plugin
+Download here: https://github.com/siradhanaventures/social-widget/raw/refs/heads/main/siradhana-social-widget.zip
