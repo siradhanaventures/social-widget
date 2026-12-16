@@ -1,5 +1,5 @@
 # social-widget
-Social Widget for Websites/WordPress/ETC
+Lightweight Social Widget for any Website (HTML/WordPress/ETC)
 
 # adding-widget-to-html-page
 ```html
