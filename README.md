@@ -1,7 +1,7 @@
-# social-widget
+# Social Widget - by SiradhanaVentures
 Lightweight Social Widget for any Website (HTML/WordPress/ETC)
 
-# adding-widget-to-html-page
+# Adding Widget to any HTML Page
 ```html
 <div class="social-widget"
      data-yt="@YourChannel"
@@ -18,10 +18,10 @@ Lightweight Social Widget for any Website (HTML/WordPress/ETC)
 <script src="/path/to/social-widget.js"></script>
 ```
 
-# view-preview
+# Live preview
 Live preview here: https://htmlpreview.github.io/?https://github.com/siradhanaventures/social-widget/blob/main/index.html
 
-# wordpress-plugin
+# WordPress Plugin
 Download here: https://github.com/siradhanaventures/social-widget/raw/refs/heads/main/siradhana-social-widget.zip
 
 # CDN for .JS
