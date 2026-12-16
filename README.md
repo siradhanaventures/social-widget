@@ -1,7 +1,7 @@
 # social-widget
 Social Widget for Websites/WordPress/ETC
 
-# adding-buttons-to-html-page
+# adding-widget-to-html-page
 ```html
 <div class="social-widget"
      data-yt="@YourChannel"
