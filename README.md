@@ -23,3 +23,6 @@ Live preview here: https://htmlpreview.github.io/?https://github.com/siradhanave
 
 # wordpress-plugin
 Download here: https://github.com/siradhanaventures/social-widget/raw/refs/heads/main/siradhana-social-widget.zip
+
+# CDN for .JS
+CDN Url here: https://cdn.jsdelivr.net/gh/siradhanaventures/social-widget@main/social-widget.js
