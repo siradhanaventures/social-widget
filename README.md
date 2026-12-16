@@ -15,7 +15,7 @@ Lightweight Social Widget for any Website (HTML/WordPress/ETC)
      data-email="hello@yourdomain.com">
 </div>
 
-<script src="/path/to/social-widget.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/siradhanaventures/social-widget@main/social-widget.js"></script>
 ```
 
 # Live preview
