@@ -1,5 +1,22 @@
 # social-widget
 Social Widget for Websites/WordPress/ETC
 
+# adding-buttons-to-html-page
+```html
+<div class="social-widget"
+     data-yt="@YourChannel"
+     data-ig="yourhandle"
+     data-fb="yourpage"
+     data-x="yourhandle"
+     data-threads="@yourhandle"
+     data-wa="919876543210"
+     data-tg="yourchannel"
+     data-li="yourprofile"
+     data-email="hello@yourdomain.com">
+</div>
+
+<script src="/path/to/social-widget.js"></script>
+```
+
 # view-preview
 Live preview here: https://htmlpreview.github.io/?https://github.com/siradhanaventures/social-widget/blob/main/index.html
